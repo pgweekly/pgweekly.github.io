@@ -4,6 +4,8 @@
 
 ## 各周
 
+- [第 49 周](/cn/2026/49/index.html)
+  - [PostgreSQL 距 DB-Engines 第三名只差 0.42 分，Databricks 有望成为 2026 年度数据库](/cn/2026/49/postgresql-db-engines-third-place.html)
 - [第 33 周](/cn/2026/33/index.html)
   - [Table AM 接口增强：扩展性与设计边界](/cn/2026/33/table-am-interface-enhancements-reverts.html)
 - [第 19 周](/cn/2026/19/index.html)

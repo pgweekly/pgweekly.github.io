@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="800" height="398" preserveAspectRatio="xMinYMin meet" viewBox="0 0 800 398" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>DB-Engines score gains, January to December 2026</title>
+	<desc>Databricks +42.2, Redis +23.9, PostgreSQL +23.0, Microsoft Fabric +11.1, Snowflake +8.7 and ClickHouse +5.4.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="800" height="398"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-398)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="800" height="398" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="25" y="362" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(9%,14%,17%); stroke:none;" transform="translate(0,724) scale(1,-1)">Who gained the most points in 2026?</text>
+			<text x="25" y="336" style="font-family: Helvetica; font-size: 15px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,672) scale(1,-1)">January to December. The award period ends in January 2027.</text>
+			<path d="M 174,311 L 174,78 Z" style="stroke: rgb(84%,88%,89%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="170.386" y="56" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,112) scale(1,-1)">0</text>
+			<path d="M 288.2,311 L 288.2,78 Z" style="stroke: rgb(84%,88%,89%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="280.972" y="56" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,112) scale(1,-1)">10</text>
+			<path d="M 402.4,311 L 402.4,78 Z" style="stroke: rgb(84%,88%,89%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="395.17199999999997" y="56" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,112) scale(1,-1)">20</text>
+			<path d="M 516.6,311 L 516.6,78 Z" style="stroke: rgb(84%,88%,89%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="509.372" y="56" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,112) scale(1,-1)">30</text>
+			<path d="M 630.8,311 L 630.8,78 Z" style="stroke: rgb(84%,88%,89%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="623.572" y="56" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,112) scale(1,-1)">40</text>
+			<path d="M 745,311 L 745,78 Z" style="stroke: rgb(84%,88%,89%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="737.772" y="56" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,112) scale(1,-1)">50</text>
+			<text x="86.432" y="288" style="font-family: Helvetica; font-size: 16px;fill: rgb(9%,14%,17%); stroke:none;" transform="translate(0,576) scale(1,-1)">Databricks</text>
+			<rect x="174" y="281" width="481.924" height="25" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(80%,35%,12%); fill-rule: evenodd;"/>
+			<text x="663.924" y="288" style="font-family: Helvetica; font-size: 15px;fill: rgb(9%,14%,17%); stroke:none;" transform="translate(0,576) scale(1,-1)">+42.2</text>
+			<text x="121.104" y="249" style="font-family: Helvetica; font-size: 16px;fill: rgb(9%,14%,17%); stroke:none;" transform="translate(0,498) scale(1,-1)">Redis</text>
+			<rect x="174" y="242" width="272.938" height="25" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(48%,52%,58%); fill-rule: evenodd;"/>
+			<text x="454.938" y="249" style="font-family: Helvetica; font-size: 15px;fill: rgb(9%,14%,17%); stroke:none;" transform="translate(0,498) scale(1,-1)">+23.9</text>
+			<text x="74.848" y="210" style="font-family: Helvetica; font-size: 16px;fill: rgb(9%,14%,17%); stroke:none;" transform="translate(0,420) scale(1,-1)">PostgreSQL</text>
+			<rect x="174" y="203" width="262.66" height="25" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,33%,56%); fill-rule: evenodd;"/>
+			<text x="444.66" y="210" style="font-family: Helvetica; font-size: 15px;fill: rgb(9%,14%,17%); stroke:none;" transform="translate(0,420) scale(1,-1)">+23.0</text>
+			<text x="48.208" y="171" style="font-family: Helvetica; font-size: 16px;fill: rgb(9%,14%,17%); stroke:none;" transform="translate(0,342) scale(1,-1)">Microsoft Fabric</text>
+			<rect x="174" y="164" width="126.762" height="25" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(48%,52%,58%); fill-rule: evenodd;"/>
+			<text x="308.762" y="171" style="font-family: Helvetica; font-size: 15px;fill: rgb(9%,14%,17%); stroke:none;" transform="translate(0,342) scale(1,-1)">+11.1</text>
+			<text x="88.192" y="132" style="font-family: Helvetica; font-size: 16px;fill: rgb(9%,14%,17%); stroke:none;" transform="translate(0,264) scale(1,-1)">Snowflake</text>
+			<rect x="174" y="125" width="99.35399999999998" height="25" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(48%,52%,58%); fill-rule: evenodd;"/>
+			<text x="281.354" y="132" style="font-family: Helvetica; font-size: 15px;fill: rgb(9%,14%,17%); stroke:none;" transform="translate(0,264) scale(1,-1)">+8.7</text>
+			<text x="81.104" y="93" style="font-family: Helvetica; font-size: 16px;fill: rgb(9%,14%,17%); stroke:none;" transform="translate(0,186) scale(1,-1)">ClickHouse</text>
+			<rect x="174" y="86" width="61.668000000000006" height="25" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(48%,52%,58%); fill-rule: evenodd;"/>
+			<text x="243.668" y="93" style="font-family: Helvetica; font-size: 15px;fill: rgb(9%,14%,17%); stroke:none;" transform="translate(0,186) scale(1,-1)">+5.4</text>
+			<text x="25" y="20" style="font-family: Helvetica; font-size: 12px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,40) scale(1,-1)">Source: DB-Engines. Bars show absolute point gains.</text>
+		</g>
+	</g>
+</svg>

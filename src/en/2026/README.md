@@ -4,6 +4,8 @@ PostgreSQL Weekly posts for 2026.
 
 ## Weeks
 
+- [Week 49](/en/2026/49/index.html)
+  - [PostgreSQL Is 0.42 Points from Third in DB-Engines, and Databricks Could Be the 2026 DBMS of the Year](/en/2026/49/postgresql-db-engines-third-place.html)
 - [Week 33](/en/2026/33/index.html)
   - [Table AM Interface Enhancements: Extensibility and Design Boundaries](/en/2026/33/table-am-interface-enhancements-reverts.html)
 - [Week 19](/en/2026/19/index.html)

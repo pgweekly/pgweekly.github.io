@@ -3,6 +3,8 @@
 # 🇬🇧 English
 
 - [2026](./en/2026/README.md)
+  - [Week 49](./en/2026/49/README.md)
+    - [PostgreSQL Is 0.42 Points from Third in DB-Engines, and Databricks Could Be the 2026 DBMS of the Year](./en/2026/49/postgresql-db-engines-third-place.md)
   - [Week 33](./en/2026/33/README.md)
     - [Table AM Interface Enhancements: Extensibility and Design Boundaries](./en/2026/33/table-am-interface-enhancements-reverts.md)
   - [Week 19](./en/2026/19/README.md)
@@ -48,6 +50,8 @@
 # 🇨🇳 中文
 
 - [2026](./cn/2026/README.md)
+  - [第 49 周](./cn/2026/49/README.md)
+    - [PostgreSQL 距 DB-Engines 第三名只差 0.42 分，Databricks 有望成为 2026 年度数据库](./cn/2026/49/postgresql-db-engines-third-place.md)
   - [第 33 周](./cn/2026/33/README.md)
     - [Table AM 接口增强：扩展性与设计边界](./cn/2026/33/table-am-interface-enhancements-reverts.md)
   - [第 19 周](./cn/2026/19/README.md)

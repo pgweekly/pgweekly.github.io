@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="800" height="592" preserveAspectRatio="xMinYMin meet" viewBox="0 0 800 592" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>SQL Server’s lead narrows to 0.42 points</title>
+	<desc>Monthly SQL Server and PostgreSQL scores and the month-to-month change in their gap. PostgreSQL closed the gap in ten of the twelve months of 2026.</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="800" height="592"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-592)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="800" height="592" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="25" y="556" style="font-family: Helvetica-Bold; font-size: 25px;fill: rgb(9%,14%,17%); stroke:none;" transform="translate(0,1112) scale(1,-1)">SQL Server’s lead narrows to 0.42 points</text>
+			<text x="25" y="530" style="font-family: Helvetica; font-size: 15px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,1060) scale(1,-1)">DB-Engines scores, January 2025 through December 2026</text>
+			<path d="M 63,504 L 85,504 Z" style="stroke: rgb(77%,22%,25%); stroke-linecap: butt; stroke-width: 3.2;"/>
+			<text x="91" y="498" style="font-family: Helvetica; font-size: 15px;fill: rgb(77%,22%,25%); stroke:none;" transform="translate(0,996) scale(1,-1)">SQL Server   689.65 in December</text>
+			<path d="M 358,504 L 380,504 Z" style="stroke: rgb(12%,33%,56%); stroke-linecap: butt; stroke-width: 3.2;"/>
+			<text x="386" y="498" style="font-family: Helvetica; font-size: 15px;fill: rgb(12%,33%,56%); stroke:none;" transform="translate(0,996) scale(1,-1)">PostgreSQL   689.23 in December</text>
+			<path d="M 65,350.540541 L 760,350.540541 Z" style="stroke: rgb(84%,88%,89%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32.316" y="346.5405405405405" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,693) scale(1,-1)">650</text>
+			<path d="M 65,391.621622 L 760,391.621622 Z" style="stroke: rgb(84%,88%,89%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32.316" y="387.6216216216216" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,775) scale(1,-1)">700</text>
+			<path d="M 65,432.702703 L 760,432.702703 Z" style="stroke: rgb(84%,88%,89%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32.316" y="428.7027027027027" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,857) scale(1,-1)">750</text>
+			<path d="M 65,473.783784 L 760,473.783784 Z" style="stroke: rgb(84%,88%,89%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="32.316" y="469.78378378378375" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,939) scale(1,-1)">800</text>
+			<polygon points="65 472.5965, 95.17391 462.9951, 125.3478 464.0369, 155.5217 461.4677, 185.6957 453.1504, 215.8696 454.6819, 246.0435 450.0734, 276.2174 436.1157, 306.3913 405.8505, 336.5652 403.9887, 366.7391 407.1256, 396.913 410.1204, 427.087 396.7617, 457.2609 398.308, 487.4348 401.0464, 517.6087 393.3273, 547.7826 392.4367, 577.9565 390.0096, 608.1304 390.7663, 638.3043 387.1545, 668.4783 390.5478, 698.6522 387.0805, 728.8261 386.3139, 759 383.1178, 759 382.7728, 728.8261 383.1425, 698.6522 382.38, 668.4783 377.8644, 638.3043 378.9498, 608.1304 381.6011, 577.9565 381.9552, 547.7826 377.3936, 517.6087 376.2992, 487.4348 375.2574, 457.2609 368.645, 427.087 363.9075, 396.913 358.2835, 366.7391 351.6588, 336.5652 344.9502, 306.3913 356.4324, 276.2174 368.0041, 246.0435 375.9171, 215.8696 375.7241, 185.6957 370.5183, 155.5217 364.7102, 125.3478 361.57, 95.17391 358.4429, 65 361.5544" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(96%,91%,92%); fill-rule: evenodd;"/>
+			<polyline points="65 472.5965, 95.17391 462.9951, 125.3478 464.0369, 155.5217 461.4677, 185.6957 453.1504, 215.8696 454.6819, 246.0435 450.0734, 276.2174 436.1157, 306.3913 405.8505, 336.5652 403.9887, 366.7391 407.1256, 396.913 410.1204, 427.087 396.7617, 457.2609 398.308, 487.4348 401.0464, 517.6087 393.3273, 547.7826 392.4367, 577.9565 390.0096, 608.1304 390.7663, 638.3043 387.1545, 668.4783 390.5478, 698.6522 387.0805, 728.8261 386.3139, 759 383.1178" style="stroke: rgb(77%,22%,25%); stroke-linecap: butt; stroke-width: 2.8; fill: None; fill-rule: evenodd;"/>
+			<circle cx="759.0" cy="383.1178378378378" r="3.3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(77%,22%,25%); fill-rule: evenodd;"/>
+			<polyline points="65 361.5544, 95.17391 358.4429, 125.3478 361.57, 155.5217 364.7102, 185.6957 370.5183, 215.8696 375.7241, 246.0435 375.9171, 276.2174 368.0041, 306.3913 356.4324, 336.5652 344.9502, 366.7391 351.6588, 396.913 358.2835, 427.087 363.9075, 457.2609 368.645, 487.4348 375.2574, 517.6087 376.2992, 547.7826 377.3936, 577.9565 381.9552, 608.1304 381.6011, 638.3043 378.9498, 668.4783 377.8644, 698.6522 382.38, 728.8261 383.1425, 759 382.7728" style="stroke: rgb(12%,33%,56%); stroke-linecap: butt; stroke-width: 2.8; fill: None; fill-rule: evenodd;"/>
+			<circle cx="759.0" cy="382.77275675675673" r="3.3" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,33%,56%); fill-rule: evenodd;"/>
+			<text x="38.259" y="308" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,616) scale(1,-1)">Jan 2025</text>
+			<text x="237.73647826086957" y="308" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,616) scale(1,-1)">Jul</text>
+			<text x="400.34595652173914" y="308" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,616) scale(1,-1)">Jan 2026</text>
+			<text x="599.8234347826087" y="308" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,616) scale(1,-1)">Jul</text>
+			<text x="747.443" y="308" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,616) scale(1,-1)">Dec</text>
+			<text x="25" y="256" style="font-family: Helvetica-Bold; font-size: 20px;fill: rgb(9%,14%,17%); stroke:none;" transform="translate(0,512) scale(1,-1)">Points PostgreSQL gained on SQL Server each month in 2026</text>
+			<text x="25" y="231" style="font-family: Helvetica; font-size: 14px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,462) scale(1,-1)">Positive values close the gap. Negative values widen it.</text>
+			<path d="M 65,80.5 L 762,80.5 Z" style="stroke: rgb(84%,88%,89%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="42.443" y="76.5" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,153) scale(1,-1)">-5</text>
+			<path d="M 65,101 L 762,101 Z" style="stroke: rgb(32%,38%,42%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="46.772" y="97.0" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,194) scale(1,-1)">0</text>
+			<path d="M 65,142 L 762,142 Z" style="stroke: rgb(84%,88%,89%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="39.544" y="138.0" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,276) scale(1,-1)">10</text>
+			<path d="M 65,183 L 762,183 Z" style="stroke: rgb(84%,88%,89%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="39.544" y="179.0" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,358) scale(1,-1)">20</text>
+			<rect x="73" y="101.0" width="34" height="94.72640000000018" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,33%,56%); fill-rule: evenodd;"/>
+			<text x="73.555" y="201.72640000000018" style="font-family: Helvetica; font-size: 13px;fill: rgb(12%,33%,56%); stroke:none;" transform="translate(0,403) scale(1,-1)">+23.1</text>
+			<text x="79.52199999999999" y="46" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,92) scale(1,-1)">Jan</text>
+			<rect x="132" y="101.0" width="34" height="15.924399999999594" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,33%,56%); fill-rule: evenodd;"/>
+			<text x="136.169" y="122.9243999999996" style="font-family: Helvetica; font-size: 13px;fill: rgb(12%,33%,56%); stroke:none;" transform="translate(0,245) scale(1,-1)">+3.9</text>
+			<text x="137.8005" y="46" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,92) scale(1,-1)">Feb</text>
+			<rect x="191" y="101.0" width="34" height="19.33150000000012" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,33%,56%); fill-rule: evenodd;"/>
+			<text x="195.169" y="126.33150000000012" style="font-family: Helvetica; font-size: 13px;fill: rgb(12%,33%,56%); stroke:none;" transform="translate(0,252) scale(1,-1)">+4.7</text>
+			<text x="196.807" y="46" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,92) scale(1,-1)">Mar</text>
+			<rect x="250" y="101.0" width="34" height="43.718300000000056" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,33%,56%); fill-rule: evenodd;"/>
+			<text x="250.555" y="150.71830000000006" style="font-family: Helvetica; font-size: 13px;fill: rgb(12%,33%,56%); stroke:none;" transform="translate(0,301) scale(1,-1)">+10.7</text>
+			<text x="256.886" y="46" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,92) scale(1,-1)">Apr</text>
+			<rect x="309" y="101.0" width="34" height="9.90560000000022" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,33%,56%); fill-rule: evenodd;"/>
+			<text x="313.169" y="116.90560000000022" style="font-family: Helvetica; font-size: 13px;fill: rgb(12%,33%,56%); stroke:none;" transform="translate(0,233) scale(1,-1)">+2.4</text>
+			<text x="313.7215" y="46" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,92) scale(1,-1)">May</text>
+			<rect x="368" y="101.0" width="34" height="34.87459999999987" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,33%,56%); fill-rule: evenodd;"/>
+			<text x="372.169" y="141.87459999999987" style="font-family: Helvetica; font-size: 13px;fill: rgb(12%,33%,56%); stroke:none;" transform="translate(0,283) scale(1,-1)">+8.5</text>
+			<text x="374.522" y="46" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,92) scale(1,-1)">Jun</text>
+			<rect x="427" y="95.4568000000001" width="34" height="5.543199999999899" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(77%,22%,25%); fill-rule: evenodd;"/>
+			<text x="432.8005" y="80.4568000000001" style="font-family: Helvetica; font-size: 13px;fill: rgb(77%,22%,25%); stroke:none;" transform="translate(0,160) scale(1,-1)">-1.4</text>
+			<text x="435.693" y="46" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,92) scale(1,-1)">Jul</text>
+			<rect x="486" y="101.0" width="34" height="4.792899999999918" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,33%,56%); fill-rule: evenodd;"/>
+			<text x="490.169" y="111.79289999999992" style="font-family: Helvetica; font-size: 13px;fill: rgb(12%,33%,56%); stroke:none;" transform="translate(0,223) scale(1,-1)">+1.2</text>
+			<text x="491.4365" y="46" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,92) scale(1,-1)">Aug</text>
+			<rect x="545" y="78.65089999999987" width="34" height="22.349100000000135" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(77%,22%,25%); fill-rule: evenodd;"/>
+			<text x="550.8005" y="63.650899999999865" style="font-family: Helvetica; font-size: 13px;fill: rgb(77%,22%,25%); stroke:none;" transform="translate(0,127) scale(1,-1)">-5.5</text>
+			<text x="550.4365" y="46" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,92) scale(1,-1)">Sep</text>
+			<rect x="604" y="101.0" width="34" height="39.8356" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,33%,56%); fill-rule: evenodd;"/>
+			<text x="608.169" y="146.8356" style="font-family: Helvetica; font-size: 13px;fill: rgb(12%,33%,56%); stroke:none;" transform="translate(0,293) scale(1,-1)">+9.7</text>
+			<text x="610.886" y="46" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,92) scale(1,-1)">Oct</text>
+			<rect x="663" y="101.0" width="34" height="7.63009999999997" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,33%,56%); fill-rule: evenodd;"/>
+			<text x="667.169" y="114.63009999999997" style="font-family: Helvetica; font-size: 13px;fill: rgb(12%,33%,56%); stroke:none;" transform="translate(0,229) scale(1,-1)">+1.9</text>
+			<text x="668.443" y="46" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,92) scale(1,-1)">Nov</text>
+			<rect x="722" y="101.0" width="34" height="14.104000000000212" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(12%,33%,56%); fill-rule: evenodd;"/>
+			<text x="726.169" y="121.10400000000021" style="font-family: Helvetica; font-size: 13px;fill: rgb(12%,33%,56%); stroke:none;" transform="translate(0,242) scale(1,-1)">+3.4</text>
+			<text x="727.443" y="46" style="font-family: Helvetica; font-size: 13px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,92) scale(1,-1)">Dec</text>
+			<text x="25" y="15" style="font-family: Helvetica; font-size: 12px;fill: rgb(32%,38%,42%); stroke:none;" transform="translate(0,30) scale(1,-1)">Source: DB-Engines. Closing 0.42 points would tie the scores. Closing 0.43 would put PostgreSQL ahead.</text>
+		</g>
+	</g>
+</svg>
